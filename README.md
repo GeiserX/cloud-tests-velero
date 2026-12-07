@@ -24,6 +24,25 @@ cd ../.. && ./oneliner.sh                 # zonal-outage scenario: destroy and r
 
 Needs `terraform`, the `aws` CLI, `helm` with the `helm-diff` plugin, `helmfile`, `kubectl`, `velero`, and a Velero backup already in the bucket that `terraform/platform-services` creates. The measured times are in the `timings.txt` files, the charts and tests in `R/`, and the write-up in [`Dissertation.pdf`](Dissertation.pdf).
 
+## Support this project
+
+**Disclosure.** The links below are affiliate links: if you sign up through them, the maintainer earns a commission
+at no extra cost to you.
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
+- [pCloud](https://partner.pcloud.com/r/159820): cloud storage for an off-cluster copy of your Velero backups.
+
+See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware
+you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that
+also support these projects.
+
+A star on GitHub helps other people find the project. You can also back the work on
+[GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or
+[Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](LICENSE)
