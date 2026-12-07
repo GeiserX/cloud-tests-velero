@@ -26,8 +26,8 @@ Needs `terraform`, the `aws` CLI, `helm` with the `helm-diff` plugin, `helmfile`
 
 ## Support this project
 
-**Disclosure.** The links below are affiliate links: if you sign up through them, the maintainer earns a commission
-at no extra cost to you.
+**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the
+maintainer earns a commission at no extra cost to you.
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan.
 - [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
